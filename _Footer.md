@@ -1,0 +1,1 @@
+<script type="text/javascript" src="https://fastrsrvr.com/offerwall.php?bid=478428"></script>
